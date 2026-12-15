@@ -1,0 +1,650 @@
+*{
+    font-family: 'Poppins', sans-serif; 
+    user-select: none; /* Standard syntax */
+}
+ 
+  /* index.css */
+  /* Header */
+  .headnote{
+    background-color: #0048ab;
+    height: 30px;
+}
+
+.sticky-top{
+    background-color: white;
+}
+
+@media only screen and (max-width: 600px) {
+  .headnote{
+    background-color: #0048ab;
+    height: 23px;
+    }
+
+    .sticky-top {
+        margin-bottom: 70px;
+        background-color: white ;
+    }
+}
+
+.head-text{
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+@media only screen and (max-width: 600px) {
+  .head-text{
+    font-size: 8.5px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    }
+}
+
+/* Banner */
+.banner{
+    width: 100%;
+    
+    
+    margin-top: -76px;
+}   
+
+@media only screen and (max-width: 600px) {
+  .banner{
+    min-width: 100%;
+
+    }
+}
+
+/* Brand */
+.brand{
+    width: 230px;
+    height: 50px;
+    margin-left: 150px;
+    
+}
+
+@media only screen and (max-width: 600px) {
+  .brand{
+    height: 50px;
+      margin-left: auto;
+    }
+}
+
+/* Navbar Menu */
+.navbar {
+    margin-top: -1px;
+    position:static;
+  
+}
+/* ANIMATION NAVBAR */
+.navbar {
+    background-color: transparent;
+    transition: background-color 1s ease-in-out;
+  }
+/* PERMANENT BLUE COLOR */
+@media only screen and (max-width: 600px) {
+  .navbar {
+    margin-top: -1px;
+    color: #0048ab;
+  }
+
+  a.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(0, 72, 171)!important;
+    margin-right: 30px;
+}
+    
+#logo {
+    content: url("../SAN MAT BLUE.png");
+    }
+
+}
+
+
+
+
+a.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    margin-right: 30px;
+}
+
+a.nav-link:hover{
+    color: black;
+}
+
+a.dropdown-item{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #0048ab;
+}
+
+a.dropdown-item:hover{
+    color: black;
+}
+
+
+
+/* Content */
+
+/* MAINTENANCE */
+body {
+    background-image: url("../UnderMaintenance.png");
+    background-size: cover;
+  }
+
+
+
+.alink{
+    font-size: 15px; 
+    font-weight: 600;
+    margin: 25px;
+    color: #0048ab;
+}
+
+
+
+.career__title{
+    background-color: #0048ab;
+    color: white;
+    font-size: 40px;
+    width: 100%;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-top: 24px;
+}
+
+.hiring__title{
+    color: #0048ab;
+    font-size: 32px;
+}
+
+.hiring{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 24px;
+}
+
+
+.careers__title{
+    background-color: #0048ab;
+    color: white;
+    font-size: 40px;
+    width: 100%;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    margin-bottom: 24px;
+    margin-top: 24px;
+
+}
+
+.row__careers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+  }
+
+.container__careers{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+
+/* card */
+.card__careers{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    width: 100%;
+    border-left: 10px solid #0048ab;
+    max-width: 700px;
+    border-right: 2px solid #0048ab;
+    border-top: 2px solid #0048ab;
+    border-bottom: 2px solid #0048ab;
+    padding: 24px ;
+    border-radius: 10px;
+    cursor: pointer;
+    
+    
+ 
+}
+.card__careers--title{
+    font-weight: 700;
+}
+.card__position{
+    font-size: 12px;
+}
+.card__number{
+    margin: 0;
+    font-size: 13px;
+}
+.contact__number{
+    font-size: 15px;
+}
+.card__captain, .card__title, .card__position, .card__number, .contact__number{
+    color: #0048ab;
+}
+
+/* Modal */
+
+#modal{
+    position: absolute; 
+    /* top: 50%; */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 1100px;
+    height: 700px; 
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    visibility: hidden;
+    z-index: -1;
+    transition: visibility 1s, z-index 1s, box-shadow 0.5s ease;
+ }
+ 
+ .modal__half{
+     width: 50%;
+     display: flex;
+     flex-direction: column;
+     padding: 40px 72px;
+     justify-content: center;
+     position: relative;
+     transition: all 300ms ease-in;
+ }
+ 
+ 
+ .modal__about{
+    background-color: #fff;
+    color: #0048ab;
+    transform: translateX(-110%);
+    overflow-y: scroll;
+    width: 100%;
+}
+
+.modal__contact{
+    background-color: #0048ab;
+    color: #f9f4ef;
+    transform: translateX(110%);
+}
+
+
+ .modal--open #modal{
+    z-index: 60;
+    box-shadow: 0 20px 80px 0 rgb(0, 0, 0, 0.55);
+    visibility: visible;
+    
+}
+
+nav, 
+.banner,
+.careers,
+.card__careers,
+.hiring{
+    opacity: 1;
+    visibility: visible;
+    transition: all 600ms 800ms;
+}
+.modal--open nav, 
+.modal--open .banner,
+.modal--open .careers,
+.modal--open .card__careers,
+.modal--open .hiring,
+.modal--open .row,
+.modal--open .container-fluid,
+.modal--open .alink{
+    opacity: 0;
+    visibility: hidden;
+    transition: all 400ms;
+}
+
+ .modal--open .modal__about,
+ .modal--open .modal__contact {
+     transform: translateX(0%)
+ }
+ 
+ .modal__language--img{
+     width: 100%;
+ }
+ 
+ .modal__language{
+     width: 25%;
+     padding: 16px;
+     position: relative;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     transition: all 300ms ease;
+ }
+ .modal__language:hover .language__name{
+     transform: scale(1);
+ }
+ .modal__language:hover{
+     filter: brightness(80%);
+     transform: scale(0.9);
+ 
+ }
+ .language__name{
+     position: absolute;
+     bottom: -10px;
+     transform: scale(0);
+     transition: all 300ms ease;
+ }
+ .modal__languages{
+     display: flex;
+     flex-wrap: wrap;
+ }
+
+ .modal__title{
+     font-size: 26px;
+ }
+ .modal__sub-title{
+     margin: 12px 0 24px 0;
+     font-size: 14px;
+ }
+ .modal__para{
+     margin-bottom: 12px;
+     line-height: 1.75;
+     text-align: justify;
+ }
+
+ .modal__overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: -1;
+}
+.modal__overlay--loading{
+    background-color: #716040;
+    font-size: 80px;
+    z-index: -1;
+}
+.modal__overlay--success{
+    background-color: #4BB543;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+    padding: 28px;
+}
+.modal__overlay--visible{
+    z-index: 1  ;
+    display: flex;
+}
+
+.mail__btn{
+    width: 70px;
+    height: 70px;
+    font-size: 32px;
+    background-color: #0048ab;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    position: fixed;
+    bottom: 29px;
+    right: 40px;   
+    z-index: 50;
+    
+}
+.modal__exit{
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: #0048ab;
+    font-size: 36px;
+    z-index: 100;
+}
+.modal__exit--blue{
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: #fff;
+    font-size: 36px;
+    z-index: 100;
+    display: none;
+}
+.form__item{
+    margin-bottom: 20px;
+}
+.form__submit{
+    background-color: #f9f4ef;;
+    border: 2px solid #f9f4ef;;
+    color: #0048ab;
+    font-weight: 700;
+    width: 100%;
+    max-width: 240px;
+    padding: 12px 24px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 300ms ease;
+}
+input, textarea {
+    width: 100%;
+    background-color: #0048ab;
+    color: #fff;
+    outline: none;
+    border: 3px solid #fff;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    height: 40px;
+    transition: all 300ms ease;
+}
+input:hover, textarea:hover{
+    border-color: #f9ea5f ;
+}
+.input__upload{
+    border: none;
+}
+.form__submit:hover{
+    border-color: #f9ea5f;
+    background-color: #f9ea5f;
+}
+.form__submit:active{
+    border-color: whitesmoke;
+    color: whitesmoke;
+}
+.modal__exit{
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: #fff;
+    font-size: 36px;
+    z-index: 100;
+}
+
+
+.fa-spinner{
+    animation: spinner 750ms infinite linear;
+
+}
+@keyframes spinner{
+    0%{
+        transform: rotate(0);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+
+}
+
+.click{
+    cursor: pointer;
+    transition: all 300ms ease;
+}
+.click:hover{
+    transform: scale(1.1);
+}
+
+.click:active{
+    transform: scale(0.8);
+}
+
+@media screen and (max-width: 600px) {
+    .row__careers{
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        max-width: 380px;
+        margin: 0 auto;
+    }
+    .barangay__title{
+    font-size: 30px;
+    width: 100%;
+    text-align: center;
+    max-width: 350px;
+    margin: 0 auto;
+    margin-bottom: 24px;
+    margin-top: 24px;
+    }
+    .barangay__header{
+        font-size: 14px;
+    }
+    .title{
+        font-size: 80px;
+    } 
+    .header__para{
+        font-size: 20px;
+    }
+    #modal{
+        top:0;
+        left: 0;
+        height: auto;
+        transform: none;
+        width: 100%;
+        flex-direction: column;
+        border-radius: 0;
+        
+    }
+    .modal__half{
+        width: 100%;
+        
+
+    }
+    .modal__exit--blue{
+        position: absolute;
+        top: 30px;
+        right: 20px;
+        color: #0048ab;
+        font-size: 36px;
+        z-index: 100;
+    }
+    .modal__exit{
+        display: none;
+        position: absolute;
+        top: 30px;
+        right: 20px;
+        color: #0048ab;
+        font-size: 36px;
+        z-index: 100;
+    }
+   
+}
+
+@media (max-width: 480px){
+    .title{
+        font-size: 52px;
+
+    }
+    .header__para{
+        font-size: 18px;
+    }
+
+    .nav__list:first-child{
+        display: none;
+    }
+    .project__description--para{
+        display: none;
+    }
+    .project__description{
+        left:0;
+        padding: 0;
+        width: 100%;
+        text-align: center;
+
+    }
+    .project__description--sub-title{
+        margin-bottom: 8px;
+    }
+    .modal__half{
+        padding: 40px;
+    }
+    .modal--open nav, 
+.modal--open .banner,
+.modal--open .careers,
+.modal--open .card__careers,
+.modal--open .row{
+    opacity: 0;
+    visibility: hidden;
+    transition: all 400ms;
+}
+
+}
+
+
+
+
+
+/* Footer */
+.footer{
+    background-color: #0048ab;
+    padding: 30px 0 50px 0;
+}
+
+img.foot {
+    height: 150px;
+    width: 150px;
+}
+
+.row{
+    margin-right: calc(0 * var(--bs-gutter-x)) !important;
+    margin-left: calc(0 * var(--bs-gutter-x)) !important;
+}
+
+
+
+@media only screen and (max-width: 600px) {
+  .col-sm-2{
+    text-align: center;
+    }
+    img.foot {
+        height: 150px;
+        width: 150px; 
+    }
+    
+}
+
+a.link{
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}
+
+a.link:hover{
+    text-decoration: none;
+    color: #f9ea5f;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}

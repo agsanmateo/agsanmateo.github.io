@@ -1,0 +1,507 @@
+
+/* source: https://www.sanmateo.gov.ph/assets/images/tourism/style.css */
+*{
+  font-family: 'Poppins', sans-serif; 
+  user-select: none; /* Standard syntax */
+}
+
+/* index.css */
+/* Header */
+.headnote{
+  background-color: #0048ab;
+  height: 30px;
+}
+
+.sticky-top{
+  background-color: white;
+}
+
+@media only screen and (max-width: 600px) {
+.headnote{
+  background-color: #0048ab;
+  height: 23px;
+  }
+
+  .sticky-top {
+      margin-bottom: 70px;
+      background-color: white ;
+  }
+}
+
+.head-text{
+  font-size: 13px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+@media only screen and (max-width: 600px) {
+.head-text{
+  font-size: 8.5px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  }
+}
+
+/* Banner */
+.banner{
+  width: 100%;
+  
+  
+  margin-top: -76px;
+}   
+
+@media only screen and (max-width: 600px) {
+.banner{
+  min-width: 100%;
+
+  }
+}
+
+/* Brand */
+.brand{
+  width: 230px;
+  height: 50px;
+  margin-left: 150px;
+  
+}
+
+@media only screen and (max-width: 600px) {
+.brand{
+  height: 50px;
+    margin-left: auto;
+  }
+}
+
+/* Navbar Menu */
+.navbar {
+  margin-top: -1px;
+  position:static;
+
+}
+/* ANIMATION NAVBAR */
+.navbar {
+  background-color: transparent;
+  transition: background-color 1s ease-in-out;
+}
+/* PERMANENT BLUE COLOR */
+@media only screen and (max-width: 600px) {
+.navbar {
+  margin-top: -1px;
+  color: #0048ab;
+}
+
+a.nav-link {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(0, 72, 171)!important;
+  margin-right: 30px;
+}
+  
+#logo {
+  content: url("../SAN MAT BLUE.png");
+  }
+
+}
+
+a.nav-link {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  margin-right: 30px;
+}
+
+a.nav-link:hover{
+  color: black;
+}
+
+a.dropdown-item{
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #0048ab;
+}
+
+a.dropdown-item:hover{
+  color: black;
+}
+
+
+/* Content */
+
+
+
+.imghover {
+  position: relative;
+  display: inline-block;
+}
+
+.imghover2 {
+  position: relative;
+  display: inline-block;
+}
+
+.hover-subtitle {
+  color: #fff;
+  font-size: 15px;
+  text-align: justify;
+  margin-right: 50%;
+  font-weight: 400;
+  letter-spacing: 3px;
+}
+
+i{
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.hover-title {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgb(0,72,171);
+  background: linear-gradient(10deg, rgba(0,72,171,1) 0%, rgba(255,255,255,0) 70%);
+  color: #f9ea5f;
+  text-align: left;
+  padding: 50px;
+  font-weight: 600;
+  font-size: 30px;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.hover-title2 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgb(0,72,171);
+  background: linear-gradient(0deg, rgba(0,72,171,1) 0%, rgba(0,72,171,0.5) 50%, rgba(255,255,255,0) 100%);
+  text-align: left;
+  padding: 25px;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.imghover2:hover .hover-title2 {
+  opacity: 1;
+}
+
+.imghover:hover .hover-title {
+  opacity: 1;
+}
+
+.tourism__title{
+    font-size: 42px;
+   
+}
+
+.tourism__description{
+    font-size: 20px;
+}
+
+
+    
+.halfBanner{
+    width: 100%;
+    position: relative;
+    margin-top: -76px;
+}
+
+.tourism__banner{
+  margin-top: 99px;
+  width: 100%;
+}
+
+/* tourism Counter */
+.tourism__container{
+    width: 100%;
+    text-align: center;
+    margin-top: 42px;
+}
+.row__tourism{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* History */
+.tourism__history{
+    margin-top: 42px;
+}
+.tourism__places--wrapper{
+    margin-top: 42px;
+    display: flex;
+    
+}
+.tourism__place{
+    margin-right: 8px;
+}
+.fa-church, .fa-utensils, .fa-camera{
+    font-size: 40px;
+}
+.tourism__img{
+    width: 100%;
+}
+.tourism__map--title{
+    margin-top: 40px;
+}
+
+/* Photo Gallery */
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 4px;
+  }
+  
+  /* Create four equal columns that sits next to each other */
+  .column {
+    flex: 25%;
+    max-width: 33.3%;
+    padding: 0 4px;
+  }
+  
+  
+  .column img {
+    margin-top: 8px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.9);
+  }
+  .modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: block;
+    max-width: 70%;
+    max-height: 70%;
+    width: 100%;
+    height: 100%;
+    object-fit:fill;
+   
+  }
+  
+  .close {
+    color: #fff;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px;
+  }
+  
+  .close:hover {
+    color: #ccc;
+  }
+    
+
+  .tourism__gallery--title{
+    margin-top: 22px;
+    text-align: center;
+    color:#0048ab;
+    font-weight: 700;
+    font-size: 50px;
+    margin-bottom: 22px;
+  }
+
+  .photoinfo{
+    margin-top: 90px;
+    text-align: center;
+    font-size: 25px;
+    color:#0048ab;
+  }
+  .cf-icon-svg {
+    width: 70px;
+}
+  .tourism__map--title{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 700;
+    color: #0048ab;
+  }
+
+  hr.new5 {
+    border: 1px solid #0048ab !important;
+    opacity: 1 !important;
+    margin-top: 72px;
+    
+  }
+
+  
+  /* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+  @media screen and (max-width: 600px) {
+    .column {
+      flex: 100%;
+      max-width: 100%;
+    }
+    
+.imghover {
+  position: relative;
+  display: inline-block;
+}
+
+.imghover2 {
+  position: relative;
+  display: inline-block;
+}
+
+.hover-subtitle {
+  color: #fff;
+  font-size: 8px;
+  text-align: left;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.hover-title {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgb(0,72,171);
+  background: linear-gradient(10deg, rgba(0,72,171,1) 0%, rgba(255,255,255,0) 70%);
+  color: #f9ea5f;
+  text-align: left;
+  padding: 20px;
+  font-weight: 600;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.hover-title2 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgb(0,72,171);
+  background: linear-gradient(0deg, rgba(0,72,171,1) 0%, rgba(0,72,171,0.5) 50%, rgba(255,255,255,0) 100%);
+  text-align: left;
+  padding: 25px;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.imghover2:hover .hover-title2 {
+  opacity: 1;
+}
+
+.imghover:hover .hover-title {
+  opacity: 1;
+}
+
+.tourism__banner {
+  margin-top:20px;
+  width:100%;
+}
+
+hr.new5{
+  border: 1px solid #0048ab !important;
+  opacity: 1 !important;
+  margin-top: 20px;
+}
+.tourism__gallery--title{
+  margin-top: 20px;
+    text-align: center;
+    color: #0048ab;
+    font-weight: 600;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.modal-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+  max-width: 90%;
+  max-width: 90%;
+  width: 100%;
+  height: auto;
+  object-fit: fill;
+  }
+
+  .photoinfo {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 15px;
+    color: #0048ab;
+  }
+
+  .tourism__map--title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #0048ab;
+  }
+
+}
+
+
+
+/*  */
+
+/* Footer */
+.footer{
+    background-color: #0048ab;
+    padding: 30px 0 50px 0;
+}
+
+img.foot {
+    height: 150px;
+    width: 150px;
+}
+
+.row{
+    margin-right: calc(0 * var(--bs-gutter-x)) !important;
+    margin-left: calc(0 * var(--bs-gutter-x)) !important;
+}
+
+
+
+@media only screen and (max-width: 600px) {
+  .col-sm-2{
+    text-align: center;
+    }
+    img.foot {
+        height: 150px;
+        width: 150px; 
+    }
+    
+}
+
+a.link{
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}
+
+a.link:hover{
+    text-decoration: none;
+    color: #f9ea5f;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}

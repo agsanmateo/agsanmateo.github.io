@@ -1,0 +1,352 @@
+*{
+    font-family: 'Poppins', sans-serif; 
+    user-select: none; /* Standard syntax */
+}
+ 
+  /* index.css */
+  /* Header */
+  .headnote{
+    background-color: #0048ab;
+    height: 30px;
+}
+
+.sticky-top{
+    background-color: white;
+}
+
+@media only screen and (max-width: 600px) {
+  .headnote{
+    background-color: #0048ab;
+    height: 23px;
+    }
+
+    .sticky-top {
+        margin-bottom: 70px;
+        background-color: white ;
+    }
+}
+
+.head-text{
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+@media only screen and (max-width: 600px) {
+  .head-text{
+    font-size: 8.5px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    }
+}
+
+/* Banner */
+.banner{
+    width: 100%;
+    
+    
+    margin-top: -76px;
+}   
+
+@media only screen and (max-width: 600px) {
+  .banner{
+    min-width: 100%;
+
+    }
+}
+
+/* Brand */
+.brand{
+    width: 230px;
+    height: 50px;
+    margin-left: 150px;
+    
+}
+
+@media only screen and (max-width: 600px) {
+  .brand{
+    height: 50px;
+      margin-left: auto;
+    }
+}
+
+/* Navbar Menu */
+.navbar {
+    margin-top: -1px;
+    position:static;
+  
+}
+/* ANIMATION NAVBAR */
+.navbar {
+    background-color: transparent;
+    transition: background-color 1s ease-in-out;
+  }
+
+  
+/* PERMANENT BLUE COLOR */
+@media only screen and (max-width: 600px) {
+  .navbar {
+    margin-top: -1px;
+    color: #0048ab;
+  }
+
+  a.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(0, 72, 171)!important;
+    margin-right: 30px;
+}
+    
+#logo {
+    content: url("../logo/SAN MAT BLUE.png");
+    }
+
+}
+
+
+
+
+a.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    margin-right: 30px;
+}
+
+a.nav-link:hover{
+    color: black;
+}
+
+a.dropdown-item{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #0048ab;
+}
+
+a.dropdown-item:hover{
+    color: black;
+}
+
+
+
+/* Barangay  */
+
+.alink{
+    font-size: 15px; 
+    font-weight: 600;
+    margin: 25px;
+    color: #0048ab;
+}
+
+
+.HeaderTitle {
+    background-color: #0048ab;
+    text-align: center;
+    color: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 85%;
+   margin-left: auto;
+   margin-right: auto;
+   font-size: 50px;
+   
+}
+
+
+
+
+.barangay_img{
+    width: 50%;
+    height: auto;
+    margin: 5px;
+}
+
+.row_barangay {
+    display: grid;
+    grid-template-columns: repeat(3, 5fr);
+    grid-gap: 40px;
+    justify-content: center;
+    margin-bottom: 10px;
+    margin: 20px;
+}
+
+
+/* card */
+.card_barangay{
+    display: flex;
+    justify-content: left;
+    width: 100%;
+    border-left: 20px solid #0048ab;
+    border-right: 2px solid #0048ab;
+    border-top: 2px solid #0048ab;
+    border-bottom: 2px solid #0048ab;
+    /* margin: 10px; */
+ 
+}
+
+.card_barangay:hover {
+    transform: scale(1.1);
+    transition: transform 0.5s ease;
+    box-shadow: 0px 7px 0px 0px #0048ab;
+    /* box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3); */
+  }
+
+.card_title{
+    font-size: 20px;
+    font-weight: 800;
+    margin-top: 5px;
+    
+}
+.card_captain{
+    font-size: 18px;
+    font-weight: 600;
+}
+.card_position{
+    font-size: 15px;
+    font-weight: 600;
+}
+.contact{
+    font-size: 15px;
+    font-weight: 600;
+}
+.number{
+    font-size: 20px;
+    font-weight: 800;
+}
+.card_captain, .card_title, .card_position, .contact, .number{
+    color: #0048ab;
+
+}
+
+@media only screen and (max-width: 600px) {
+
+    .alink{
+        font-size: 12px; 
+        font-weight: 600;
+        margin: 15px;
+        color: #0048ab;
+    }
+
+    .container-fluid{
+        width: 100%;
+
+    }
+
+.HeaderTitle {
+    width: 90%;
+    font-size: 30px;
+    padding: 5px;
+    text-align: center;
+}
+   
+.barangay_img{
+    height: auto;
+    margin: 5px;
+}
+
+.row_barangay{
+    display: flex;
+    flex-direction: column;
+    grid-gap:1px;
+    margin-left: -5px;
+}
+
+/* card */
+.card_barangay{
+    display: flex;
+    justify-content: left;
+    width: 100%;
+    border-left: 20px solid #0048ab;
+    margin: 10px;
+ 
+}
+
+.card_barangay:hover {
+    transform: scale(1.1);
+    transition: transform 0.5s ease;
+    box-shadow: 5px 5px 5px 5px #0048ab;
+  }
+
+.card_title{
+    font-size: 20px;
+    font-weight: 800;
+    
+}
+.card_captain{
+    font-size: 15px;
+    font-weight: 600;
+}
+.card_position{
+    font-size: 12px;
+    font-weight: 600;
+}
+.contact{
+    font-size: 12px;
+    font-weight: 800;
+}
+.number{
+    font-size: 12px;
+    font-weight: 800;
+}
+.card_captain, .card_title, .card_position, .contact, .number{
+    color: #0048ab;
+
+}
+
+
+    
+
+}
+
+/* Footer */
+.footer{
+    background-color: #0048ab;
+    padding: 30px 0 50px 0;
+}
+
+img.foot {
+    height: 150px;
+    width: 150px; 
+}
+
+.row{
+    margin-right: calc(0 * var(--bs-gutter-x)) !important;
+    margin-left: calc(0 * var(--bs-gutter-x)) !important;
+}
+
+
+
+@media only screen and (max-width: 600px) {
+  .col-sm-2{
+    text-align: center;
+    }
+    img.foot {
+        height: 150px;
+        width: 150px; 
+    }
+    
+}
+
+a.link{
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}
+
+a.link:hover{
+    text-decoration: none;
+    color: #f9ea5f;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}

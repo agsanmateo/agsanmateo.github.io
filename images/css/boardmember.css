@@ -1,0 +1,285 @@
+*{
+  font-family: 'Poppins', sans-serif; 
+  user-select: none; /* Standard syntax */
+}
+
+/* index.css */
+/* Header */
+.headnote{
+  background-color: #0048ab;
+  height: 30px;
+}
+
+.sticky-top{
+  background-color: white;
+}
+
+@media only screen and (max-width: 600px) {
+.headnote{
+  background-color: #0048ab;
+  height: 23px;
+  }
+
+  .sticky-top {
+      margin-bottom: 70px;
+      background-color: white ;
+  }
+}
+
+.head-text{
+  font-size: 13px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+@media only screen and (max-width: 600px) {
+.head-text{
+  font-size: 8.5px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  }
+}
+
+/* Banner */
+.banner{
+  width: 100%;
+  
+  
+  margin-top: -76px;
+}   
+
+@media only screen and (max-width: 600px) {
+.banner{
+  min-width: 100%;
+
+  }
+}
+
+/* Brand */
+.brand{
+  width: 230px;
+  height: 50px;
+  margin-left: 150px;
+  
+}
+
+@media only screen and (max-width: 600px) {
+.brand{
+  height: 50px;
+    margin-left: auto;
+  }
+}
+
+/* Navbar Menu */
+.navbar {
+  margin-top: -1px;
+  position:static;
+
+}
+/* ANIMATION NAVBAR */
+.navbar {
+  background-color: transparent;
+  transition: background-color 1s ease-in-out;
+}
+/* PERMANENT BLUE COLOR */
+@media only screen and (max-width: 600px) {
+.navbar {
+  margin-top: -1px;
+  color: #0048ab;
+}
+
+a.nav-link {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(0, 72, 171)!important;
+  margin-right: 30px;
+}
+  
+#logo {
+  content: url("../logo/SAN MAT BLUE.png");
+  }
+
+}
+
+
+
+
+a.nav-link {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  margin-right: 30px;
+}
+
+a.nav-link:hover{
+  color: black;
+}
+
+a.dropdown-item{
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #0048ab;
+}
+
+a.dropdown-item:hover{
+  color: black;
+}
+
+
+  
+  /* Content */
+  
+ 
+  .alink {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 25px;
+    color: #0048ab;
+  }
+
+ 
+.maincontainer {
+  display: flex;
+  max-width:100%;
+  margin-left: 40px;
+  margin-right: 40px;
+  margin-bottom: 40px;
+  margin-top: 40px;
+  gap: 20px;
+}
+
+.leftcontainer{
+  width: 50%;
+}
+
+.rightcontainer{
+  width: 50%;
+}
+  .imgcontainer{
+    width: 100%;
+    margin: 0 auto;
+  }
+  .boardmemberimg {
+    width: 100%;
+
+  }
+ 
+
+.nametitlecontainer{
+  background-color: #0048ab;
+  padding: 3px;
+  border-left: 20px solid #f9ea5f;
+}
+
+.name {
+ color: white;
+ text-align: left;
+ font-size: 20px;
+ font-weight: 600;
+ margin-left: 10px;
+}
+.position{
+  color: white;
+  text-align: left;
+  font-size: 16px;
+  font-weight: 400;
+  margin-left: 10px;
+}
+
+  .boardmember {
+    color: #0048ab;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: justify;
+  }
+  .boardmembercontact {
+    color: #0048ab;
+    font-weight: 600;
+    font-size: 20px;
+  }
+  
+  .boardmembercontainer {
+   color: #0048ab;
+  text-align: justify;
+  margin-top: 40px;
+  font-weight: 600;
+  }
+  
+  
+  
+  @media only screen and (max-width: 600px) {
+    .maincontainer{
+      display: flex;
+      flex-direction: column;
+      max-width: 100%;
+      margin-right: 10px;
+      margin-left: 10px;
+    
+     }
+     .leftcontainer, .rightcontainer{
+      width: 100%;
+      margin: 0 auto;
+     }
+    }
+   
+  
+  @media only screen and (max-width: 600px) {
+    .alink {
+      font-size: 13px;
+      font-weight: 600;
+      margin: 20px;
+      color: #0048ab;
+    }
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #0048ab;
+    padding: 30px 0 50px 0;
+  }
+  
+  img.foot {
+    height: 150px;
+    width: 150px; 
+  }
+  
+  .row{
+    margin-right: calc(0 * var(--bs-gutter-x)) !important;
+    margin-left: calc(0 * var(--bs-gutter-x)) !important;
+  }
+  
+  
+  
+  @media only screen and (max-width: 600px) {
+    .col-sm-2 {
+      text-align: center;
+    }
+    img.foot {
+      height: 150px;
+      width: 150px;
+    }
+  }
+  
+  a.link {
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  a.link:hover {
+    text-decoration: none;
+    color: #f9ea5f;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: "Poppins", sans-serif;
+  }
+  

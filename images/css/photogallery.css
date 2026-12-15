@@ -1,0 +1,520 @@
+*{
+    font-family: 'Poppins', sans-serif; 
+    user-select: none; /* Standard syntax */
+  }
+  
+  /* index.css */
+  /* Header */
+  .headnote{
+    background-color: #0048ab;
+    height: 30px;
+  }
+  
+  .sticky-top{
+    background-color: white;
+  }
+  
+  @media only screen and (max-width: 600px) {
+  .headnote{
+    background-color: #0048ab;
+    height: 23px;
+    }
+  
+    .sticky-top {
+        margin-bottom: 70px;
+        background-color: white ;
+    }
+  }
+  
+  .head-text{
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+  
+  @media only screen and (max-width: 600px) {
+  .head-text{
+    font-size: 8.5px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    }
+  }
+  
+  /* Banner */
+  .banner{
+    width: 100%;
+    
+    
+    margin-top: -76px;
+  }   
+  
+  @media only screen and (max-width: 600px) {
+  .banner{
+    min-width: 100%;
+  
+    }
+  }
+  
+  /* Brand */
+  .brand{
+    width: 230px;
+    height: 50px;
+    margin-left: 150px;
+    
+  }
+  
+  @media only screen and (max-width: 600px) {
+  .brand{
+    height: 50px;
+      margin-left: auto;
+    }
+  }
+  
+  /* Navbar Menu */
+  .navbar {
+    margin-top: -1px;
+    position:static;
+  
+  }
+
+  /* ANIMATION NAVBAR */
+.navbar {
+  background-color: transparent;
+  transition: background-color 1s ease-in-out;
+}
+  /* PERMANENT BLUE COLOR */
+  @media only screen and (max-width: 600px) {
+  .navbar {
+    margin-top: -1px;
+    color: #0048ab;
+  }
+  
+  a.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(0, 72, 171)!important;
+    margin-right: 30px;
+  }
+    
+    
+#logo {
+    content: url("../SAN MAT BLUE.png");
+    }
+
+}
+
+
+
+
+a.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    margin-right: 30px;
+}
+
+a.nav-link:hover{
+    color: black;
+}
+
+a.dropdown-item{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #0048ab;
+}
+
+a.dropdown-item:hover{
+    color: black;
+}
+
+
+
+
+/* Content */
+
+body {
+  background-image: url("../UnderMaintenance.png");
+  background-size: cover;
+}
+
+
+.alink{
+    font-size: 15px; 
+    font-weight: 600;
+    margin: 25px;
+    color: #0048ab;
+}
+
+
+.HeaderTitle {
+    background-color: #0048ab;
+    text-align: center;
+    color: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 85%;
+   margin-left: auto;
+   margin-right: auto;
+   font-size: 45px;
+   
+}
+
+
+/* Card */
+.galleryContainer {
+    
+    flex-wrap: wrap;
+  
+    max-width: 1200px;
+    margin: 0 auto;
+ 
+  }
+
+.galleryRow{
+    display:flex;
+    justify-content: center;
+
+}
+
+
+  /* CARD */
+  .galleryCard {
+    width: calc(33.33% - 10px);
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .galleryCard img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.2s ease-out;
+  }
+  
+  .galleryCard:hover img {
+    transform: scale(1.1);
+  }
+
+  .galleryTitle {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    font-weight: 600;
+    background-image: linear-gradient(to top, rgba(0, 72, 171, 1), rgba(255, 255, 255, 0));
+    color: #fff;
+    transition: transform 0.2s ease-out;
+    transform: translateY(100%);
+    text-align: center;
+  }
+  
+  .galleryCard:hover .galleryTitle {
+    transform: translateY(0);
+  }
+
+  .galleryInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+
+  /*  */
+
+  /* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgba(255, 255, 255, 0.9); /* Black w/ opacity */
+}
+
+.modal-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  align-items: center;
+  background-color: #0048ab;
+}
+
+.modal-image {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.modalInfo {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.modalTitle {
+  color:white;
+  font-weight: 600;
+  font-size: 35px;
+  letter-spacing: 1.5px;
+}
+
+.modalDate {
+  color:white;
+  font-size: 20px;
+  margin-bottom: 100px;
+}
+
+.modalParagraph {
+  color:white;
+  font-size:20px;
+  text-align: justify;
+}
+
+@media only screen and (max-width:  600px){
+  .modal-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+  }
+  
+.modalInfo {
+
+  width: 100%;
+  text-align: center;
+}
+.galleryRow{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0 auto;
+
+}
+
+.galleryContainer{
+  width: 100%;
+  margin: 0 auto;
+}
+/* CARD */
+.galleryCard {
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+}
+.HeaderTitle{
+  width: 100%;
+  font-size: 40px;
+}
+
+
+}
+
+/* BUNTIS 1 */
+.theoneandonly1{
+  height: 450px !important;
+}
+.theoneandonly{
+  height: 146px !important;
+}
+
+
+
+/* Caption of Modal Image */
+#caption {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  color: #ccc;
+  padding: 10px 0;
+  height: 150px;
+}
+
+/* Add Animation */
+.modal, #caption {  
+  -webkit-animation-name: zoom;
+  -webkit-animation-duration: 0.6s;
+  animation-name: zoom;
+  animation-duration: 0.6s;
+}
+
+@-webkit-keyframes zoom {
+  from {-webkit-transform:scale(0)} 
+  to {-webkit-transform:scale(1)}
+}
+
+@keyframes zoom {
+  from {transform:scale(0)} 
+  to {transform:scale(1)}
+}
+
+/* Add animation */
+.modal-container.zoom-out {
+  animation-name: zoom-out;
+  animation-duration: 0.3s;
+}
+
+@keyframes zoom-out {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(0);
+  }
+}
+
+/* The Close Button */
+.close {
+  position: absolute;
+  top: 15px;
+  right: 35px;
+  color: #0048ab;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.close:hover,
+.close:focus {
+  color: #bbb;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* 100% Image Width on Smaller Screens */
+@media only screen and (max-width: 700px){
+  .modal-image {
+    width: 100%;
+  }
+}
+
+
+/*  */
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.swiper {
+  width: 100%;
+  height: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.swiper-slide {
+  background-size: cover;
+  background-position: center;
+}
+
+.mySwiper2 {
+  height: 80%;
+  width: 100%;
+}
+
+.mySwiper {
+  height: 20%;
+  box-sizing: border-box;
+  padding: 10px 0;
+}
+
+.mySwiper .swiper-slide {
+  width: 25%;
+  height: 100%;
+  /* opacity: 0.4; */
+}
+
+.mySwiper .swiper-slide-thumb-active {
+  opacity: 1;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+/* Footer */
+.footer{
+    background-color: #0048ab;
+    padding: 30px 0 50px 0;
+}
+
+img.foot {
+    height: 150px;
+    width: 150px; 
+}
+
+
+
+
+@media only screen and (max-width: 600px) {
+  .col-sm-2{
+    text-align: center;
+    }
+    img.foot {
+        height: 150px;
+        width: 150px; 
+    }
+    
+}
+
+a.link{
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}
+
+a.link:hover{
+    text-decoration: none;
+    color: #f9ea5f;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}

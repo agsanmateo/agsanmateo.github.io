@@ -1,0 +1,847 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    user-select: none;
+    /* Standard syntax */
+}
+
+/* index.css */
+/* Header */
+.headnote {
+    background-color: #0048ab;
+    height: 30px;
+}
+
+.sticky-top {
+    background-color: white;
+}
+
+@media only screen and (max-width: 600px) {
+    .headnote {
+        background-color: #0048ab;
+        height: 23px;
+    }
+
+    .sticky-top {
+        margin-bottom: 70px;
+        background-color: white;
+    }
+}
+
+.head-text {
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+@media only screen and (max-width: 600px) {
+    .head-text {
+        font-size: 8.5px;
+        font-family: 'Poppins', sans-serif;
+        font-weight: 600;
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+}
+
+/* Banner */
+.banner {
+    width: 100%;
+
+
+    margin-top: -76px;
+}
+
+@media only screen and (max-width: 600px) {
+    .banner {
+        min-width: 100%;
+
+    }
+}
+
+/* Brand */
+.brand {
+    width: 230px;
+    height: 50px;
+    margin-left: 150px;
+
+}
+
+@media only screen and (max-width: 600px) {
+    .brand {
+        height: 50px;
+        margin-left: auto;
+    }
+}
+
+/* Navbar Menu */
+.navbar {
+    margin-top: -1px;
+    position: static;
+
+}
+
+/* ANIMATION NAVBAR */
+.navbar {
+    background-color: transparent;
+    transition: background-color 1s ease-in-out;
+}
+
+/* PERMANENT BLUE COLOR */
+@media only screen and (max-width: 600px) {
+    .navbar {
+        margin-top: -1px;
+        color: #0048ab;
+    }
+
+    a.nav-link {
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        color: rgb(0, 72, 171) !important;
+        margin-right: 30px;
+    }
+
+    #logo {
+        content: url("../logo/SAN MAT BLUE.png");
+    }
+
+}
+
+
+
+
+a.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    margin-right: 30px;
+}
+
+a.nav-link:hover {
+    color: black;
+}
+
+a.dropdown-item {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #0048ab;
+}
+
+a.dropdown-item:hover {
+    color: black;
+}
+
+
+
+/* Sanguniang Bayan */
+
+p {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+.container {
+    margin-top: 40px;
+}
+
+.alink {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 25px;
+    color: #0048ab;
+}
+
+hr {
+    /* margin: 2rem 0; */
+    border-left: 1050px solid #0048ab !important;
+    opacity: 1 !important;
+    height: 10px !important;
+    border-right: 225px solid #f9ea5f !important;
+    border-top: 1px solid #fff !important;
+}
+
+.HeaderTitle {
+    font-size: 50px;
+    font-weight: 800;
+    text-align: center;
+    color: #0048ab;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+
+.mayor__title--wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-top: 24px;
+
+
+}
+
+.mayor__title {
+    background-color: #0048ab;
+    color: white;
+    font-size: 40px;
+    width: 100%;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-bottom: 30px;
+
+}
+
+.council__img {
+    width: 100%;
+
+    border-radius: 20px;
+
+}
+
+.council__name {
+    margin: 0;
+}
+
+.bayan__name,
+.council__name {
+    color: #0048ab;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* .council__name2{
+    color: #0048ab;
+    font-weight: 800;
+    font-size: 13px;
+    margin-top: 8px;
+} */
+
+.council__position {
+    font-weight: 500;
+    color: #0048ab;
+    text-align: center;
+}
+
+/* 
+.council__position2{
+    font-weight: 600;
+    color: #0048ab;
+    margin-top: -8px;
+    font-size: 14px;
+} */
+.bayan__position {
+    color: #0048ab;
+}
+
+.bayan__content {
+    display: flex;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.bayan__title {
+    font-size: 30px;
+    color: #0048ab;
+    font-weight: 700;
+    text-align: center;
+
+
+}
+
+.paragraphTitle {
+    text-align: left;
+    margin-left: 20px;
+}
+
+.kontak {
+    text-align: center;
+    /* margin-left: 20px; */
+}
+
+
+.council__content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.council__row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 20px;
+    max-width: 1280px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* .council__content:nth-last-child(-n+2) {
+    grid-column: span 2;
+    
+  } */
+.council__row--2 {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+    max-width: 320px;
+    margin: 0 auto;
+
+}
+
+.council__row--3 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+    max-width: 640px;
+    margin: 0 auto;
+
+}
+
+.council__name {
+    margin-top: 8px;
+}
+
+.council__name,
+.council__position {
+    font-size: 14px;
+    /* text-align: center; */
+}
+
+.council__container {
+    margin-bottom: 24px;
+    margin-top: 24px;
+}
+
+
+/* Modal */
+
+#modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 1100px;
+    height: 650px;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    visibility: hidden;
+    z-index: -1;
+    transition: visibility 1s, z-index 1s, box-shadow 0.5s ease;
+
+
+
+}
+
+.modal__half {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    transition: all 300ms ease-in;
+
+}
+
+
+.modal__about {
+    background-color: #fff;
+    color: #0048ab;
+    transform: translateX(-110%);
+}
+
+.modal__contact {
+    background-color: #0048ab;
+    color: #f9f4ef;
+    transform: translateX(110%);
+
+}
+
+
+.modal--open #modal {
+    z-index: 60;
+    box-shadow: 0 20px 80px 0 rgb(0, 0, 0, 0.55);
+    visibility: visible;
+
+
+}
+
+nav,
+.banner,
+.careers,
+.card__careers,
+.hiring {
+    opacity: 1;
+    visibility: visible;
+    transition: all 600ms 800ms;
+}
+
+.modal--open nav,
+.modal--open hr,
+.modal--open .banner,
+.modal--open .careers,
+.modal--open .card__careers,
+.modal--open .hiring,
+.modal--open .row,
+.modal--open .container-fluid,
+.modal--open .alink,
+.modal--open .HeaderTitle,
+.modal--open .council__content,
+.modal--open .mayor__title {
+    /* visibility: hidden; */
+    opacity: 0.5;
+    /* transition: all 400ms; */
+}
+
+.modal--open body {
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+
+.modal--open .modal__about,
+.modal--open .modal__contact {
+    transform: translateX(0%)
+}
+
+
+
+
+.modal__title {
+    font-size: 26px;
+    text-align: left;
+    font-weight: 600;
+    color: #f9ea5f;
+    margin-left: 40px;
+}
+
+.modal__sub-title {
+    margin: 12px 50px 24px 20px;
+    font-size: 14px;
+
+}
+
+.modal__para {
+    margin-bottom: 12px;
+    line-height: 1.75;
+    text-align: justify;
+}
+
+.modal__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: -1;
+
+}
+
+.modal__overlay--loading {
+    background-color: #716040;
+    font-size: 80px;
+    z-index: -1;
+}
+
+.modal__overlay--success {
+    background-color: #4BB543;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+    padding: 28px;
+}
+
+.modal__overlay--visible {
+    z-index: 1;
+    display: flex;
+}
+
+.mail__btn {
+    width: 70px;
+    height: 70px;
+    font-size: 32px;
+    background-color: #0048ab;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    position: fixed;
+    bottom: 29px;
+    right: 40px;
+    z-index: 50;
+
+}
+
+.modal__exit {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: #0048ab;
+    font-size: 36px;
+    z-index: 100;
+}
+
+.modal__exit--blue {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: #fff;
+    font-size: 36px;
+    z-index: -1;
+    display: none;
+}
+
+.form__item {
+    margin-bottom: 20px;
+}
+
+.form__submit {
+    background-color: #f9f4ef;
+    ;
+    border: 2px solid #f9f4ef;
+    ;
+    color: #0048ab;
+    font-weight: 700;
+    width: 100%;
+    max-width: 240px;
+    padding: 12px 24px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 300ms ease;
+}
+
+input,
+textarea {
+    width: 100%;
+    background-color: #0048ab;
+    color: #fff;
+    outline: none;
+    border: 3px solid #fff;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    height: 40px;
+    transition: all 300ms ease;
+}
+
+input:hover,
+textarea:hover {
+    border-color: #f9ea5f;
+}
+
+.input__upload {
+    border: none;
+}
+
+.form__submit:hover {
+    border-color: #f9ea5f;
+    background-color: #f9ea5f;
+}
+
+.form__submit:active {
+    border-color: whitesmoke;
+    color: whitesmoke;
+}
+
+.modal__exit {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: #fff;
+    font-size: 36px;
+    z-index: 100;
+}
+
+.fa-spinner {
+    animation: spinner 750ms infinite linear;
+
+}
+
+.modalimg {
+    /* height: 100%; */
+    width: 100%;
+}
+
+@keyframes spinner {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+
+}
+
+.click {
+    cursor: pointer;
+    transition: all 300ms ease;
+}
+
+.click:hover {
+    transform: scale(1.1);
+}
+
+.click:active {
+    transform: scale(0.9);
+}
+
+@media screen and (max-width: 600px) {
+    .mayor__title {
+        width: 100%;
+    }
+
+    .bayan__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .bayan__title {
+        text-align: center;
+    }
+
+    .bayan__img--wrapper {
+        text-align: center;
+    }
+
+    .modal--open nav,
+.modal--open hr,
+.modal--open .banner,
+.modal--open .careers,
+.modal--open .card__careers,
+.modal--open .hiring,
+.modal--open .row,
+.modal--open .container-fluid,
+.modal--open .alink,
+.modal--open .HeaderTitle,
+.modal--open .council__content,
+.modal--open .mayor__title {
+    visibility: hidden;
+    /* opacity: 0.5; */
+    /* transition: all 400ms; */
+}
+
+
+    .council__row {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+
+        max-width: 1200px;
+        margin: 0 auto;
+
+    }
+
+    .council__row--2 {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-gap: 20px;
+        max-width: 900px;
+        margin: 0 auto;
+        margin-top: 30px;
+
+    }
+
+    .council__row--3 {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-gap: 20px;
+        max-width: 900px;
+        margin: 0 auto;
+        margin-top: 30px;
+
+    }
+
+    .council__content {
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .council__img {
+        width: 100%;
+        height: auto;
+        max-width: 300px;
+    }
+
+
+}
+
+@media screen and (max-width: 600px) {
+    .HeaderTitle {
+
+        text-align: center;
+        color: #0048ab;
+        font-size: 30px;
+        width: 90%;
+
+
+    }
+
+    hr {
+
+        border-left: 305px solid #0048ab !important;
+        opacity: 1 !important;
+        height: 10px !important;
+        border-right: 60px solid #f9ea5f !important;
+        border-top: 1px solid #fff !important;
+    }
+
+
+    .row__careers {
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        max-width: 380px;
+        margin: 0 auto;
+    }
+
+    .barangay__title {
+        font-size: 30px;
+        width: 100%;
+        text-align: center;
+        max-width: 350px;
+        margin: 0 auto;
+        margin-bottom: 24px;
+        margin-top: 24px;
+    }
+
+    .barangay__header {
+        font-size: 14px;
+    }
+
+    .title {
+        font-size: 80px;
+    }
+
+    .header__para {
+        font-size: 20px;
+    }
+
+    #modal {
+
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        overflow-y: scroll;
+        -webkit-overflow-scrolling: touch;
+        height: auto;
+        transform: none;
+        width: 100%;
+        flex-direction: column;
+        border-radius: 0;
+
+
+
+
+    }
+
+    .modal__half {
+        width: 100%;
+
+
+
+
+    }
+
+    .modal__exit {
+        visibility: hidden;
+    }
+
+    .modal__exit--blue {
+        visibility: visible;
+        color: #0048ab;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 36px;
+        z-index: 999;
+        display: block;
+    }
+
+    .click:hover {
+        transform: scale(0);
+    }
+
+}
+
+@media (max-width: 480px) {
+    .modal__half {
+        padding: 10px;
+    }
+
+    .council__name {
+        width: 100%;
+    }
+
+}
+
+
+
+/* Footer */
+.footer {
+    background-color: #0048ab;
+    padding: 30px 0 50px 0;
+}
+
+
+
+img.foot {
+    height: 150px;
+    width: 150px;
+}
+
+
+
+@media only screen and (max-width: 600px) {
+    .col-sm-2 {
+        text-align: center;
+    }
+
+    img.foot {
+        height: 150px;
+        width: 150px;
+    }
+
+}
+
+a.link {
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}
+
+a.link:hover {
+    text-decoration: none;
+    color: #f9ea5f;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}

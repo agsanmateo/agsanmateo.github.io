@@ -1,0 +1,313 @@
+*{
+  font-family: 'Poppins', sans-serif; 
+  user-select: none; /* Standard syntax */
+}
+
+/* index.css */
+/* Header */
+.headnote{
+  background-color: #0048ab;
+  height: 30px;
+}
+
+.sticky-top{
+  background-color: white;
+}
+
+@media only screen and (max-width: 600px) {
+.headnote{
+  background-color: #0048ab;
+  height: 23px;
+  }
+
+  .sticky-top {
+      margin-bottom: 70px;
+      background-color: white ;
+  }
+}
+
+.head-text{
+  font-size: 13px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+@media only screen and (max-width: 600px) {
+.head-text{
+  font-size: 8.5px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  }
+}
+
+/* Banner */
+.banner{
+  width: 100%;
+  
+  
+  margin-top: -76px;
+}   
+
+@media only screen and (max-width: 600px) {
+.banner{
+  min-width: 100%;
+
+  }
+}
+
+/* Brand */
+.brand{
+  width: 230px;
+  height: 50px;
+  margin-left: 150px;
+  
+}
+
+@media only screen and (max-width: 600px) {
+.brand{
+  height: 50px;
+    margin-left: auto;
+  }
+}
+
+/* Navbar Menu */
+.navbar {
+  margin-top: -1px;
+  position:static;
+
+}
+/* ANIMATION NAVBAR */
+.navbar {
+  background-color: transparent;
+  transition: background-color 1s ease-in-out;
+}
+/* PERMANENT BLUE COLOR */
+@media only screen and (max-width: 600px) {
+.navbar {
+  margin-top: -1px;
+  color: #0048ab;
+}
+
+a.nav-link {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(0, 72, 171)!important;
+  margin-right: 30px;
+}
+  
+#logo {
+  content: url("../SAN MAT BLUE.png");
+  }
+
+}
+
+
+
+
+a.nav-link {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  margin-right: 30px;
+}
+
+a.nav-link:hover{
+  color: black;
+}
+
+a.dropdown-item{
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #0048ab;
+}
+
+a.dropdown-item:hover{
+  color: black;
+}
+
+
+
+
+
+/* Video Gallery */
+
+
+
+.alink{
+    font-size: 15px; 
+    font-weight: 600;
+    margin: 25px;
+    color: #0048ab;
+}
+
+.videocontainer{
+  max-width: 100%;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  margin-left: 40px;
+  margin-right: 40px;
+
+}
+
+.videorow {
+  display: flex;
+  flex-direction: row;
+}
+
+
+.col-4 {
+  flex: 1;
+  margin-right: 50px;
+}
+
+.col-7 {
+  flex: 2;
+  padding: 0 20px;
+}
+
+iframe {
+  width: 100%;
+}
+
+
+
+.HeaderTitle {
+    background-color: #0048ab;
+    text-align: center;
+    color: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 100%;
+   margin-left: auto;
+   margin-right: auto;
+   
+}
+
+.paragraphTitle{
+    color: #0048ab;
+    font-weight: 600;
+    font-size: 25px;
+}
+
+.date{
+    color: #0048ab;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.sentence{
+    color: #0048ab;
+    font-weight: 500;
+    font-size: 15px;
+    text-align: justify;
+}
+
+@media only screen and (max-width: 600px) {
+  .alink {
+  font-size: 12px;
+  margin: 10px;
+  }
+
+  .videocontainer {
+    max-width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .videorow{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  iframe{
+    width: 100%;
+  }
+  
+  .col-4 {
+    order: 1;
+    margin-bottom: 20px;
+    width: 100% !important;
+    margin:0;
+  }
+  
+  .col-7 {
+    order: 2;
+    padding: 0;
+    width: 100% !important;
+  }
+  
+  .HeaderTitle {
+    font-size: 18px;
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+  }
+  
+  .paragraphTitle {
+    font-size: 18px;
+    width: 100%;
+  }
+  
+  .date {
+    font-size: 14px;
+    width: 100%;
+  }
+  
+  .sentence {
+    font-size: 13px;
+    width: 100%;
+  }
+  }
+
+/* Footer */
+.footer{
+    background-color: #0048ab;
+    padding: 30px 0 50px 0;
+}
+
+img.foot {
+    height: 150px;
+    width: 150px; 
+}
+
+
+
+
+@media only screen and (max-width: 600px) {
+  .col-sm-2{
+    text-align: center;
+    }
+    img.foot {
+        height: 150px;
+        width: 150px; 
+    }
+    
+}
+
+a.link{
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}
+
+a.link:hover{
+    text-decoration: none;
+    color: #f9ea5f;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}

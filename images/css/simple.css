@@ -1,0 +1,354 @@
+/*
+ * Simple flat presentation.
+ * This file loads last and removes motion, shadows, custom fonts, and
+ * decorative effects while preserving layout and navigation.
+ */
+
+/* System typography. Icons use <i> and keep their Font Awesome font. */
+html,
+body,
+div,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+span,
+li,
+button,
+input,
+textarea,
+label,
+font,
+table,
+td,
+th {
+	font-family: Arial, Helvetica, sans-serif !important;
+}
+
+/* No motion anywhere. */
+*,
+*::before,
+*::after {
+	transition: none !important;
+	animation: none !important;
+}
+
+html {
+	scroll-behavior: auto !important;
+}
+
+/* Flat surfaces: no rounded corners, shadows, gradients, or filters. */
+*,
+*::before,
+*::after {
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	text-shadow: none !important;
+	background-image: none !important;
+}
+
+img {
+	filter: none !important;
+}
+
+/* Keep hover feedback, but make it instant and static. */
+a:hover,
+button:hover,
+.button:hover,
+.aboutbtn:hover,
+.pagasa-btn:hover,
+.fallback-link:hover,
+.card:hover,
+.resource:hover,
+.img-services:hover,
+.arrow:hover,
+.clone-simple-link:hover {
+	transform: none !important;
+}
+
+/* Solid navigation, always readable. */
+.navbar,
+.navbar.sticky-top {
+	background: #fff !important;
+}
+
+.navbar .nav-link {
+	color: #0048ab !important;
+}
+
+.navbar .nav-link:hover {
+	color: #000 !important;
+}
+
+.navbar .dropdown-menu {
+	background: #fff !important;
+	border: 1px solid #b9c9dd !important;
+}
+
+.navbar .dropdown-item {
+	color: #0048ab !important;
+}
+
+.navbar .dropdown-item:hover {
+	color: #000 !important;
+	background: #f2f6fb !important;
+}
+
+@media (min-width: 1400px) {
+	.navbar-nav > li > a.nav-link {
+		font-size: 13px !important;
+		margin-right: 10px !important;
+	}
+	.navbar-nav > li:last-child > a.nav-link {
+		margin-right: 0 !important;
+	}
+}
+
+/* The logo comes from the WordPress custom logo setting. */
+#logo {
+	content: normal !important;
+}
+
+.navbar-toggler {
+	padding: 6px 10px;
+	color: #0048ab;
+	background: #fff;
+	border: 1px solid #0048ab;
+	font-size: 22px;
+	line-height: 1;
+}
+
+/* Banners sit below the navigation instead of sliding under it. */
+.videobackground,
+img.banner,
+img.halfBanner {
+	margin-top: 0 !important;
+}
+
+.videobackground {
+	background: #fff !important;
+}
+
+/* Simple home sections and lists. */
+.clone-home-section {
+	margin: 32px 0;
+}
+
+.clone-section-title {
+	background: #0048ab;
+	color: #fff;
+	font-size: 18px;
+	font-weight: 700;
+	margin: 0 0 10px;
+	padding: 10px 12px;
+	text-align: center;
+}
+
+.clone-simple-list {
+	border: 1px solid #c9d6e8;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.clone-simple-list li {
+	border-bottom: 1px solid #dbe5f0;
+	color: #123;
+	padding: 10px 12px;
+}
+
+.clone-simple-list li:last-child {
+	border-bottom: 0;
+}
+
+.clone-simple-list a {
+	color: #0048ab;
+	display: block;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.clone-simple-list a:hover {
+	color: #000;
+	text-decoration: underline;
+}
+
+/* Simple link panels replace heavy third-party iframes. */
+.clone-simple-panel {
+	background: #f7f9fc;
+	border: 1px solid #c9d6e8;
+	margin: 20px 0;
+	padding: 18px 20px;
+	text-align: center;
+}
+
+.clone-simple-panel p {
+	color: #0048ab;
+	margin: 0 0 12px;
+}
+
+.clone-simple-link {
+	display: inline-block;
+	padding: 9px 16px;
+	background: #f9ea5f;
+	color: #0048ab !important;
+	border: 1px solid #d6c63e;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.clone-simple-link:hover {
+	background: #fff;
+	color: #0048ab !important;
+}
+
+.clone-simple-panel .wp-block-buttons {
+	justify-content: center;
+}
+
+/* Readable solid backgrounds for source hover captions. */
+.hover-title,
+.hover-title2 {
+	background: #0048ab !important;
+	color: #fff !important;
+}
+
+/* Keep keyboard focus visible. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+	outline: 2px solid #0048ab !important;
+	outline-offset: 2px;
+}
+
+/* Simple text indicator for Bootstrap accordions (the source used an icon). */
+.accordion-button::after {
+	content: "+" !important;
+	width: auto !important;
+	height: auto !important;
+	margin-left: auto;
+	background-image: none !important;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1;
+	transform: none !important;
+}
+
+.accordion-button:not(.collapsed)::after {
+	content: "\2212" !important;
+	transform: none !important;
+}
+
+/* Hide any legacy intro elements. */
+.splash,
+.clone-skip-splash {
+	display: none !important;
+}
+
+/* Home page blocks (content is edited in the WordPress block editor). */
+.wp-block-image {
+	margin: 0 0 16px;
+}
+
+.wp-block-image img {
+	display: block;
+	height: auto;
+	max-width: 100%;
+}
+
+.clone-home-banner {
+	margin: 0 0 16px !important;
+}
+
+.clone-home-banner img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.clone-home-section .wp-block-heading.clone-section-title {
+	margin: 0 0 10px;
+}
+
+.clone-btn-yellow .wp-block-button__link {
+	background: #f9ea5f !important;
+	color: #0048ab !important;
+	border: 1px solid #d6c63e;
+}
+
+.clone-btn-yellow .wp-block-button__link:hover {
+	background: #fff !important;
+	color: #0048ab !important;
+}
+
+.wp-block-button__link {
+	background: #0048ab;
+	color: #fff !important;
+	font-weight: 700;
+	padding: 10px 16px;
+	text-decoration: none;
+}
+
+.wp-block-button__link:hover {
+	background: #002f73;
+	color: #fff !important;
+}
+
+/* Footer widgets. */
+.footer .col-sm-2 {
+	color: #fff;
+}
+
+.footer .footer-widget {
+	margin-bottom: 14px;
+}
+
+.footer .footer-heading {
+	color: #fff;
+	font-size: 14px;
+	font-weight: 700;
+	margin: 0 0 8px;
+	text-transform: uppercase;
+}
+
+.footer p,
+.footer li,
+.footer .widget {
+	color: #fff;
+	font-size: 11px;
+	line-height: 1.7;
+}
+
+.footer a {
+	color: #fff;
+	text-decoration: none;
+}
+
+.footer a:hover {
+	color: #f9ea5f;
+}
+
+.footer .wp-block-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.footer .wp-block-list li {
+	margin: 0 0 2px;
+}
+
+.footer .wp-block-image {
+	margin: 0;
+}
+
+.footer img {
+	display: block;
+	height: auto;
+	max-width: 150px;
+}

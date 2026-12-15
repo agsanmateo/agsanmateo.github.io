@@ -1,0 +1,481 @@
+*{
+    font-family: 'Poppins', sans-serif; 
+    user-select: none; /* Standard syntax */
+}
+ 
+  /* index.css */
+  /* Header */
+  .headnote{
+    background-color: #0048ab;
+    height: 30px;
+}
+
+.sticky-top{
+    background-color: white;
+}
+
+@media only screen and (max-width: 600px) {
+  .headnote{
+    background-color: #0048ab;
+    height: 23px;
+    }
+
+    .sticky-top {
+        margin-bottom: 70px;
+        background-color: white ;
+    }
+}
+
+.head-text{
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+@media only screen and (max-width: 600px) {
+  .head-text{
+    font-size: 8.5px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    }
+}
+
+/* Banner */
+.banner{
+    width: 100%;
+    
+    
+    margin-top: -76px;
+}   
+
+@media only screen and (max-width: 600px) {
+  .banner{
+    min-width: 100%;
+
+    }
+}
+
+/* Brand */
+.brand{
+    width: 230px;
+    height: 50px;
+    margin-left: 150px;
+    
+}
+
+@media only screen and (max-width: 600px) {
+  .brand{
+    height: 50px;
+      margin-left: auto;
+    }
+}
+
+/* Navbar Menu */
+.navbar {
+    margin-top: -1px;
+    position:static;
+  
+}
+/* ANIMATION NAVBAR */
+.navbar {
+  background-color: transparent;
+  transition: background-color 1s ease-in-out;
+}
+/* PERMANENT BLUE COLOR */
+@media only screen and (max-width: 600px) {
+  .navbar {
+    margin-top: -1px;
+    color: #0048ab;
+  }
+
+  a.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(0, 72, 171)!important;
+    margin-right: 30px;
+}
+    
+#logo {
+    content: url("../logo/SAN MAT BLUE.png");
+    }
+
+}
+
+
+
+
+a.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    margin-right: 30px;
+}
+
+a.nav-link:hover{
+    color: black;
+}
+
+a.dropdown-item{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #0048ab;
+}
+
+a.dropdown-item:hover{
+    color: black;
+}
+
+
+
+/* department  */
+
+.alink{
+    font-size: 15px; 
+    font-weight: 600;
+    margin: 25px;
+    color: #0048ab;
+}
+
+
+.HeaderTitle {
+    background-color: #0048ab;
+    text-align: center;
+    color: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 100%;
+   margin-left: auto;
+   margin-right: auto;
+   font-size: 50px;
+   
+}
+
+
+.department_img{
+    height: 150px;
+    margin: 5px;
+    
+}
+
+.row_department{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-gap:20px;
+    justify-content: center;
+    display: flex;   
+    margin-bottom: 10px;
+}
+
+/* card */
+.card_department{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    width: 40%;
+    border-left: 20px solid #0048ab;
+    border-right: 2px solid #0048ab;
+    border-top: 2px solid #0048ab;
+    border-bottom: 2px solid #0048ab;
+    margin: 10px;
+ 
+}
+
+.card_department:hover {
+    transform: scale(1.1);
+    transition: transform 0.5s ease;
+    box-shadow: 0px 7px 0px 0px #0048ab;
+    /* box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3); */
+  }
+
+  .card_info{
+    margin-right: 4px !important;
+  }
+
+.card_title{
+    font-size: 15px;
+    font-weight: 600;
+    color:#0048ab;
+
+
+}
+
+
+/* MODAL */
+
+
+  /* The Modal (background) */
+  .modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    padding-top: 100px; /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(255, 255, 255, 0.9); /* Black w/ opacity */
+  }
+
+  .modal-container {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 50% 50%;
+  }
+  .modal-container-image {
+    width: 100%;
+    float: left;
+    padding: 20px;
+    background-color: white;
+  }
+
+  .modalDetails{
+    display: flex;
+  }
+
+  .modal-image{
+    width: 200px;
+    height: 200px;
+  }
+  .modalTitle{
+    color: #0048ab;
+    font-size: 25px;
+    font-weight: 800;
+  }
+  .modalName{
+    color: #0048ab;
+    font-size:20px;
+    font-weight: 600;
+  }
+  .modalPosition{
+    color: #0048ab;
+    font-size:15px;
+    margin-top: -13px;
+  }
+  .modalContacts{
+    color: #0048ab;
+    font-size:15px;
+
+  }
+
+  
+  .modal-thumbnail{
+    width: 100%;
+  }
+  
+  .modal-container-info {
+    width: 100;
+    float: right;
+    padding: 20px;
+    background-color: #0048ab;
+  }
+
+  .modalParagraph{
+    color: white;
+  }
+  
+  .modal-container-info p {
+    margin-top: 0;
+  }
+  .modalTitle{
+    text-transform: uppercase;
+  }
+
+  /* Caption of Modal Image */
+#caption {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    text-align: center;
+    color: #ccc;
+    padding: 10px 0;
+    height: 150px;
+  }
+  
+  /* Add Animation */
+  .modal, #caption {  
+    -webkit-animation-name: zoom;
+    -webkit-animation-duration: 0.6s;
+    animation-name: zoom;
+    animation-duration: 0.6s;
+  }
+  
+  @-webkit-keyframes zoom {
+    from {-webkit-transform:scale(0)} 
+    to {-webkit-transform:scale(1)}
+  }
+  
+  @keyframes zoom {
+    from {transform:scale(0)} 
+    to {transform:scale(1)}
+  }
+  
+  /* Add animation */
+  .modal-container.zoom-out {
+    animation-name: zoom-out;
+    animation-duration: 0.3s;
+  }
+  
+  @keyframes zoom-out {
+    from {
+      transform: scale(1);
+    }
+    to {
+      transform: scale(0);
+    }
+  }
+  
+  /* The Close Button */
+  .close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #0048ab;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .close:hover,
+  .close:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  /* 100% Image Width on Smaller Screens */
+  @media only screen and (max-width: 700px){
+    .modal-image {
+      width: 100%;
+    }
+  }
+  
+
+ 
+
+@media only screen and (max-width: 600px) {
+
+    .alink{
+        font-size: 12px; 
+        font-weight: 600;
+        margin: 15px;
+        color: #0048ab;
+    }
+
+.HeaderTitle {
+    width: 90%;
+    font-size: 30px;
+    padding: 5px;
+    text-align: center;
+}
+   
+.department_img{
+    height: 100px;
+    margin: 5px;
+}
+
+.row_department{
+    display: flex;
+    flex-direction: column;
+    grid-gap:1px;
+    
+}
+.modal-container{
+  display: flex;
+  flex-direction: column;
+}
+.modalDetails{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.modalTitle{
+  font-weight: 600;
+}
+/* card */
+.card_department{
+    display: flex;
+    justify-content: left;
+    width: 95%;
+    border-left: 20px solid #0048ab;
+    margin: 10px;
+    align-items: center;
+   
+}
+
+.card_department:hover {
+    transform: scale(1.1);
+    transition: transform 0.5s ease;
+    box-shadow: 5px 5px 5px 5px #0048ab;
+  }
+
+.card_title{
+    font-size: 20px;
+    font-weight: 600;
+    
+}
+
+.modal-image {
+  width: 60%;
+ 
+}
+
+}
+
+/* Footer */
+.footer{
+    background-color: #0048ab;
+    padding: 30px 0 50px 0;
+}
+
+img.foot {
+    height: 150px;
+    width: 150px; 
+}
+
+.row{
+    margin-right: calc(0 * var(--bs-gutter-x)) !important;
+    margin-left: calc(0 * var(--bs-gutter-x)) !important;
+}
+
+
+
+@media only screen and (max-width: 600px) {
+  .col-sm-2{
+    text-align: center;
+    }
+    img.foot {
+        height: 150px;
+        width: 150px; 
+    }
+    
+}
+
+a.link{
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}
+
+a.link:hover{
+    text-decoration: none;
+    color: #f9ea5f;
+    font-weight: 400;
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}
